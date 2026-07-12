@@ -1,0 +1,311 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+
+@import url("https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Karla:ital,wght@0,200..800;1,200..800&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  background-color: #ffff;
+  font-size: 16px;
+  font-family: "Karla", sans-serif;
+}
+.nav-bar {
+  width: 80%;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.handb{
+  display: none;
+}
+.menue ul {
+  display: flex;
+  margin: 15px 5px;
+}
+.menue li {
+  list-style-type: none;
+  padding: 10px;
+}
+.menue a {
+  text-decoration: none;
+  text-transform: uppercase;
+  color: hsl(273, 4%, 51%);
+  font-size: 13px;
+}
+.menue-btn {
+  border: 1px solid black;
+}
+.menue-btn a {
+  font-family: "Karla", sans-serif;
+  font-weight: 700;
+  padding: 5px 20px;
+}
+.hero-con {
+  background: url("../images/bg-pattern-how-we-work-desktop.svg") top right
+    no-repeat hsl(256, 26%, 20%);
+
+  padding: 80px 0;
+  height: 90vh;
+  position: relative;
+}
+.mobile-img{
+  display: none;
+}
+.hero-con::before {
+  content: "";
+  position: absolute;
+
+  width: 200px;
+  min-height:90vh;
+
+  background: url("../images/bg-pattern-intro-left-desktop.svg") no-repeat;
+
+  left: 0;
+  bottom: -250px; /* Extends into the next section */
+}
+.hero-flex {
+  display: flex;
+  width: 80%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.text-con {
+  padding: 0 25px;
+  color: #ffff;
+}
+hr {
+  width: 150px;
+  margin-bottom: 50px;
+}
+.text-con h1,
+.about h2 {
+  font-size: 65px;
+  line-height: 0.8;
+  font-family: "DM Serif Display", serif;
+  font-weight: 400;
+  font-style: normal;
+  margin-bottom: 30px;
+}
+.text-con p {
+  font-size: 15px;
+  line-height: 1.5;
+  font-family: "Karla", sans-serif;
+  font-weight: 300;
+  color: hsl(0, 0%, 98%);
+  margin-bottom: 40px;
+}
+.text-con a {
+  color: hsl(0, 0%, 98%);
+  text-decoration: none;
+  text-transform: uppercase;
+  border: 1px solid hsl(0, 0%, 98%);
+  padding: 8px 20px;
+  font-size: 13px;
+}
+.about {
+  width: 80%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.about hr {
+  margin-top: 300px;
+}
+.card {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 80px;
+}
+.item img {
+  width: 80px;
+  margin-bottom: 20px;
+}
+.item h3 {
+  font-size: 25px;
+  font-family: "DM Serif Display", serif;
+  font-weight: 400;
+  margin-bottom: 20px;
+}
+.item p {
+  font-size: 15px;
+  line-height: 1.5;
+  font-family: "Karla", sans-serif;
+  font-weight: 300;
+}
+.find{
+  width: 80%;
+  max-width: 1200px;
+  margin: 100px auto;
+ 
+  background: url(../images/bg-pattern-intro-right-desktop.svg) top right
+   no-repeat hsl(256, 26%, 20%);
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding:60px 100px ;
+}
+.find-text{
+ width: 70%;
+
+}
+.find h2{
+  color: #ffff;
+   font-size: 40px;
+  font-family: "DM Serif Display", serif;
+  font-weight: 700;
+}
+.find a{
+  text-decoration: none;
+  text-transform: uppercase;
+  color: #ffff;
+   border: 1px solid hsl(0, 0%, 98%);
+   padding: 8px 15px;
+}
+.footer{
+  background-color: hsl(0, 0%, 98%);
+  background-image: url(../images/bg-pattern-footer-desktop.svg);
+  background-position: top left;
+  background-repeat: no-repeat;
+}
+.social-con{
+  width: 80%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.socials img{
+  margin: 0 5px;
+}
+.line{
+  width: 80%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.line hr{
+  width: 100%;
+}
+.footer-flex{
+  width: 80%;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  padding-bottom: 50px;
+}
+.footer-flex h3{
+  color:  hsl(273, 4%, 51%);
+  text-transform: uppercase;
+  font-size: 14px;
+  margin-bottom: 30px;
+}
+.footer-flex li{
+  list-style-type: none;
+  font-size: 14px;
+  font-family: "Karla", sans-serif;
+  font-weight: 900;
+  text-transform: uppercase;
+  line-height: 2.0;
+   color:  hsl(273, 4%, 51%);
+}
+
+
+/* mobile */
+
+@media (max-width:768px){
+
+    .menue{
+        display:none;
+    }
+    .handb{
+      display: block;
+    }
+    .nav-bar{
+      margin: 20px;
+    }
+    .hero-con{
+      background-image: url("../images/bg-pattern-how-we-work-mobile.svg");
+        padding: 0;
+        height: fit-content;
+    }
+    .hero-flex{
+      flex-direction: column-reverse;
+      width: 100%;
+      align-items: center;
+    }
+    .text-con{
+        padding: 40px 30px;
+        text-align: center;
+    }
+    .text-con h1,
+    .about h2{
+      font-size: 40px;
+      text-align: center;
+    }
+    .text-con p{
+      font-size: 12px;
+    }
+    .text-con a{
+     
+    }
+
+    .find{
+        padding: 40px 20px;
+        flex-direction: column;
+        align-items: center;
+    }
+    .item{
+      text-align: center;
+    }
+    .item img{
+      width: 60px;
+    }
+    .desktop-img{
+      display: none;
+    }
+    .mobile-img{
+      display: block;
+      width: 500px;
+    }
+    hr{
+      display: none;
+    }
+    .card{
+      flex-direction: column;
+    }
+    .social-con{
+      flex-direction: column;
+      gap: 12px;
+    }
+    .footer-flex{
+      flex-direction: column;
+    }
+    .about{
+      margin-top: 20px;
+    }
+    .find{
+      padding: 20px 0;
+    }
+    .find h2{
+      font-size: 30px;
+
+    }
+    .find a{
+      display: block;
+      margin: 30px 0;
+    }
+    .footer h3{
+      text-align: center;
+    }
+    .footer li{
+      text-align: center;
+    }
+}
